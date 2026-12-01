@@ -52,3 +52,4 @@ export default function App() {
 
   3. Passare solo la prop stato mantiene il componente semplice, riutilizzabile anche altrove e indipendente
   dalla struttura interna dell'oggetto server, lasciando al padre il compito di calcolare lo stato.
+  */
